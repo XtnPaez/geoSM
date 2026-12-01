@@ -63,3 +63,13 @@ Catálogo estático inspirado en CKAN; inventario compartido `site/assets/layers
 - Se adopta CC BY 4.0 para contenidos originales propios y MIT para código propio. Véase [política de licencias](LICENSE.md) en la raíz. Los materiales de terceros conservan sus condiciones; permisos concretos de redistribución pendientes.
 - Proyecto explica la elección de licencias; footer actualizado.
 - Metadatos ampliados, QMD y pruebas responsive diferidos. Próxima meta: preparar GitHub, Actions, Pages y dominio geosm.ar; sin publicación ni cambios remotos realizados.
+
+## 0.3.0 — 2026-12-01 — publicación inicial
+- GitHub Actions y Pages operativos; commit de referencia `c8bb82b`.
+- Dominio registrado y propiedad verificada; DNS A y CNAME resuelven públicamente. HTTPS y validación final pendientes.
+
+## 0.3.1 — desarrollo, 2026-12-01
+- Identidad editorial-tecnológica, Montserrat local, menú hamburguesa, cabecera y footer compactos, novedades limitadas a tres. Validación local por responsable; commit `7c2db24`.
+- Favicon SVG/PNG y Lab con tarjetas de arquitectura e instituciones.
+- Última revisión Lab: directorio de badges y catálogo compacto, fuente única `lab.json`, adaptación responsive. Entregada, pendiente de validación y commit.
+- Documentación consolidada. Sin merge ni release confirmado.

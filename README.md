@@ -1,80 +1,60 @@
 # geoSM
-**Observatorio Territorial de General San Martín**
+**Observatorio Territorial del partido de General San Martín**
 
-![Estado](https://img.shields.io/badge/estado-formulación-yellow) ![Ámbito](https://img.shields.io/badge/ámbito-General%20San%20Martín-lightgrey)
+![Estado](https://img.shields.io/badge/estado-publicado-green) ![Desarrollo](https://img.shields.io/badge/develop-0.3.1-yellow)
 
-Iniciativa ciudadana independiente, no gubernamental, de información geográfica, datos abiertos y diagnóstico territorial. Busca demostrar también la capacidad profesional de integrar SIG, ingeniería de datos, Git, IA e infraestructura eficiente sin resignar calidad.
+Iniciativa ciudadana independiente y no gubernamental de datos abiertos, información geográfica y diagnóstico territorial. Acceso gratuito sin registro. No representa al municipio.
 
-| Producto | Función | Directorio |
+- [Sitio publicado](https://xtnpaez.github.io/geoSM/)
+- Dominio propio: `geosm.ar` (validación de GitHub Pages y HTTPS pendientes al 1/12/2026).
+
+| Producto | Función | Ruta web |
 |---|---|---|
-| geoSM | Observatorio | `site/` |
-| geoSMart | Visualizador | `visor/` |
-| geoSM Datos | Catálogo y datos publicables | `datos/` |
-| geoSM Informes | Análisis territoriales | `informes/` |
-| geoSM Lab | Procesos y experimentación | `lab/` |
+| geoSM | Portada y novedades | `site/index.html` |
+| geoSMart | Visualizador | `site/mapa/` |
+| geoSM Datos | Catálogo y descargas | `site/datos/` |
+| geoSM Informes | Análisis territoriales | `site/informes/` |
+| geoSM Lab | Directorio tecnológico e institucional | `site/lab/` |
+| Proyecto | Identidad y licencias | `site/proyecto/` |
+
+## Estado al 1 de diciembre de 2026
+
+`main`: despliegue automático operativo, commit de referencia `c8bb82b`. `develop`: diseño v0.3.1 validado por el responsable en escritorio y teléfono, commit `7c2db24`; ajustes posteriores de favicon y Lab entregados, pendientes de commit y validación final. No se presume un merge ni un release etiquetado.
+
+## Desarrollo local
+
+Desde la raíz, con Python 3 y Git:
+
+```bash
+python tools/publicar_datos.py
+python -m http.server 8000 --directory site
+```
+
+Abrir http://localhost:8000/. No usar `file://`. Las bibliotecas y Montserrat se alojan localmente; `tools/preparar.py` y `tools/preparar_tipografia.py` permiten preparar dependencias cuando falten (requieren internet). Las teselas OSM requieren conexión.
+
+## Gestión de contenidos
+
+| Archivo | Función |
+|---|---|
+| `site/assets/layers.json` | Inventario compartido por visor y catálogo |
+| `site/assets/news.json` | Hasta tres novedades efectivamente publicadas |
+| `site/assets/lab.json` | Fuente única de badges y tarjetas de Lab |
+| `site/assets/partials/` | Cabecera y footer compartidos |
+| `datos/publicados/geografias/` | Geografías canónicas publicables |
+| `site/geografias/` | Copias generadas, excluidas de Git |
 
 ## Documentación
-- [Documento fundacional vigente](docs/documento_fundacional.md)
+- [Documento fundacional](docs/documento_fundacional.md)
 - [Decisiones](docs/decisiones.md)
 - [Roadmap](docs/roadmap.md)
 - [Identidad visual](docs/identidad_visual.md)
-- [Inventario y evaluación](docs/inventario.md)
+- [Inventario](docs/inventario.md)
 - [Política editorial](docs/politica_editorial.md)
 - [Infraestructura](docs/infraestructura.md)
+- [Fuentes](datos/catalogo/fuentes.md)
+- [Recursos](datos/catalogo/recursos.md)
+- [Capas](datos/catalogo/capas.md)
+- [Licencias](LICENSE.md)
 - [Cambios](CHANGELOG.md)
 
-Estado actual: catálogo y visor validados localmente; sin publicación pública ni informes publicados. Repositorio: https://github.com/XtnPaez/geoSM . No representa al municipio. Licencias propias: CC BY 4.0 y MIT; véase [política de licencias](LICENSE.md).
-
-## Prototipo 0.1.0 (local, no publicar todavía)
-
-Desde la raíz: `python tools/preparar.py` (requiere internet para descargar Leaflet 1.9.4 y Bootstrap 5.3.3 a archivos locales, con licencias). Luego `python -m http.server 8000 --directory site` y abrir http://localhost:8000/. Las teselas OSM requieren conexión. No abrir HTML por file://.
-
-La aplicación vive en `site/`; las capas canónicas en `datos/publicados/geografias/`. El script copia las capas al sitio local. No hay despliegue automático: **no subir las capas a un repositorio público hasta confirmar permisos de redistribución**. El ZIP contiene datos para pruebas privadas. Para GitHub Pages se deberá preparar un artefacto estático desde site/ mediante Actions, tras autorización. DNS diferido.
-
-El catálogo de capas es `site/assets/layers.json`. Los indicadores y su JOIN quedan previstos, no implementados. No se han ejecutado pruebas de navegador ni de red. El entorno de creación no pudo descargar bibliotecas; el script es requisito previo.
-
-## Actualización 0.1.1
-Superponer los archivos del ZIP de actualización en la raíz. No volver a ejecutar preparar.py si las dependencias y geografías ya están instaladas. Header y footer en `site/assets/partials/`; navegación resuelta desde layout.js para subrutas de GitHub Pages. Probar por HTTP, no file://.
-
-## 0.1.2 — 2026-11-24
-
-- Header y footer persistentes; navegación con badges.
-- Orden de capas mediante flechas; prioridad visual y de clic por pane Leaflet. Localidades arriba inicialmente.
-- Eliminados botones de encuadre y consulta del partido; consulta directa.
-- Fuentes informadas: IGN (partido), Poblaciones.org (localidades). Recurso exacto y licencias pendientes.
-- Prueba de navegador y móvil pendiente; no publicar datos hasta verificar permisos.
-
-## 0.1.3 — 2026-11-24
-
-- Badges informativos sin enlace, fondo institucional y texto blanco; navegación independiente.
-- Jerarquía de capas, header y footer aprobados por el responsable. Prueba móvil diferida.
-- Datos declarados abiertos por el responsable; licencia específica, recurso exacto y condiciones de atribución aún no documentados ni verificados.
-- GitHub Pages pendiente de publicación.
-
-## 0.1.4 — 2026-11-24
-
-- Los badges institucionales son los enlaces de navegación; se eliminan los textos inferiores. Sustituye la decisión de 0.1.3.
-- Se conserva el fondo cromático y el texto blanco; la sección activa se distingue con un contorno blanco.
-- Prueba visual pendiente. Responsive, GitHub Pages y dominio diferidos.
-
-## 0.1.5 — 2026-11-27
-
-- Badges de navegación sin cambios visuales por hover, clic o sección activa; se conserva foco de teclado.
-- Portada simplificada y cuatro fichas con botones cromáticos.
-- Página Proyecto accesible desde el footer; texto institucional propuesto.
-- Visualizador y datos sin cambios. Responsive, publicación y DNS diferidos.
-
-## Corrección de presentación de la versión local 0.1.5
-Descomprimir el ZIP de actualización en la raíz del repositorio, respetando los directorios. La página `site/proyecto/index.html` debe existir. El navegador cargará `style.css?v=0.1.5-fix1` y los fragmentos de cabecera/pie sin caché para evitar restos de versiones anteriores. Probar `http://localhost:8000/` y `http://localhost:8000/proyecto/`. No es necesario ejecutar `tools/preparar.py` nuevamente. La publicación pública y las pruebas en celular siguen diferidas.
-
-
-## 0.2.0 — Catálogo de datos (2026-11-27)
-
-Catálogo estático inspirado en CKAN; inventario compartido `site/assets/layers.json`. Descargas GeoJSON y GeoPackage; QMD diferido. Ejecutar `python tools/publicar_datos.py` para copiar recursos locales sin descargar bibliotecas. Licencias específicas pendientes de verificar antes de publicación pública.
-
-## 0.2.1 — Licencias y cierre local (2026-11-27)
-
-- El responsable confirmó todas las pruebas funcionales del catálogo 0.2.0 y el inventario compartido; navegador validado.
-- Se adopta CC BY 4.0 para contenidos originales propios y MIT para código propio. Véase [política de licencias](LICENSE.md) en la raíz. Los materiales de terceros conservan sus condiciones; permisos concretos de redistribución pendientes.
-- Proyecto explica la elección de licencias; footer actualizado.
-- Metadatos ampliados, QMD y pruebas responsive diferidos. Próxima meta: preparar GitHub, Actions, Pages y dominio geosm.ar; sin publicación ni cambios remotos realizados.
+Código propio MIT; contenidos propios CC BY 4.0. Los materiales de terceros conservan sus condiciones. Las capas iniciales están publicadas; la evidencia de licencias específicas y metadatos sigue pendiente de revisión prioritaria. No incorporar nuevas capas sin verificar sus permisos.

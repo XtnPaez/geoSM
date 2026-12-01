@@ -1,0 +1,109 @@
+[
+  {
+    "id": "institutions",
+    "title": "Instituciones y comunidades",
+    "items": [
+      {
+        "name": "BAHRA",
+        "url": "http://www.bahra.gob.ar/",
+        "description": "BAHRA: referencia de códigos mediante cruce espacial; iniciativa del IGN, INDEC y Mapa Educativo."
+      },
+      {
+        "name": "IGN",
+        "url": "https://www.ign.gob.ar/",
+        "description": "Fuente oficial del límite del partido."
+      },
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "description": "Comunidad de cartografía abierta que aporta el mapa base."
+      },
+      {
+        "name": "OSGeo",
+        "url": "https://www.osgeo.org/",
+        "description": "Promueve el software geoespacial libre, incluido QGIS."
+      },
+      {
+        "name": "Poblaciones",
+        "url": "https://poblaciones.org/",
+        "description": "Fuente de las geometrías de localidades."
+      }
+    ]
+  },
+  {
+    "id": "architecture",
+    "title": "Arquitectura",
+    "items": [
+      {
+        "name": "QGIS",
+        "url": "https://qgis.org/",
+        "description": "Edición, análisis y validación de capas geográficas."
+      },
+      {
+        "name": "PostGIS",
+        "url": "https://postgis.net/",
+        "description": "Procesamiento espacial local y reproducible en PostgreSQL."
+      },
+      {
+        "name": "GeoJSON",
+        "url": "https://geojson.org/",
+        "description": "Formato abierto para publicar geometrías en la web."
+      },
+      {
+        "name": "CSV",
+        "url": "https://www.rfc-editor.org/rfc/rfc4180",
+        "description": "Formato previsto para estadísticas vinculadas a geometrías."
+      },
+      {
+        "name": "HTML",
+        "url": "https://developer.mozilla.org/es/docs/Web/HTML",
+        "description": "Estructura semántica del sitio estático."
+      },
+      {
+        "name": "CSS",
+        "url": "https://developer.mozilla.org/es/docs/Web/CSS",
+        "description": "Identidad visual y adaptación a pantallas."
+      },
+      {
+        "name": "JavaScript",
+        "url": "https://developer.mozilla.org/es/docs/Web/JavaScript",
+        "description": "Interactividad en el navegador sin backend."
+      },
+      {
+        "name": "Bootstrap",
+        "url": "https://getbootstrap.com/",
+        "description": "Estilos locales para una interfaz responsive."
+      },
+      {
+        "name": "Leaflet",
+        "url": "https://leafletjs.com/",
+        "description": "Visualización cartográfica web liviana y abierta."
+      },
+      {
+        "name": "Git",
+        "url": "https://git-scm.com/",
+        "description": "Control de versiones y recuperación de cambios."
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/",
+        "description": "Repositorio público y transparencia del desarrollo."
+      },
+      {
+        "name": "GitHub Actions",
+        "url": "https://github.com/features/actions",
+        "description": "Automatización de la preparación y publicación."
+      },
+      {
+        "name": "GitHub Pages",
+        "url": "https://pages.github.com/",
+        "description": "Alojamiento estático sin servidor propio."
+      },
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "description": "Mapa base colaborativo con atribución."
+      }
+    ]
+  }
+]

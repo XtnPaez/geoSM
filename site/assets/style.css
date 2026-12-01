@@ -77,3 +77,13 @@ h1{font-weight:700;line-height:1.22;letter-spacing:-.025em}h2,h3{font-weight:600
  footer{padding:.4rem .8rem;font-size:.7rem}.footer-info{flex:1 1 9rem}main{padding:1rem}.hero{padding:.6rem 0 1.25rem}.news-item{grid-template-columns:1fr;gap:.25rem}.news{margin-top:1.5rem}
 }
 @media(max-width:520px){.products{grid-template-columns:1fr}.product{padding:1rem}.product h2{font-size:1.25rem}}
+
+/* Lab: arquitectura y recursos */
+.lab-architecture{margin-top:clamp(1.5rem,3vw,2.5rem)}
+.lab-architecture>h2{font-size:1.45rem;margin:0 0 1rem}
+.lab-resources{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1rem}
+.lab-resource{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #dedede;border-radius:.5rem;padding:1.15rem;box-shadow:0 2px 8px #00000008}
+.lab-resource h3{font-size:1.15rem;color:#242424;margin:0 0 .6rem}
+.lab-resource p{font-size:.9rem;color:#505050;margin:0 0 1rem;flex:1}
+.lab-resource a{align-self:flex-start;color:#242424;font-size:.85rem;font-weight:600;text-underline-offset:3px}
+.lab-resource a:hover{color:#505050}

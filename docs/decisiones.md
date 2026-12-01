@@ -72,3 +72,12 @@ Catálogo estático inspirado en CKAN; inventario compartido `site/assets/layers
 - Se adopta CC BY 4.0 para contenidos originales propios y MIT para código propio. Véase [política de licencias](../LICENSE.md) en la raíz. Los materiales de terceros conservan sus condiciones; permisos concretos de redistribución pendientes.
 - Proyecto explica la elección de licencias; footer actualizado.
 - Metadatos ampliados, QMD y pruebas responsive diferidos. Próxima meta: preparar GitHub, Actions, Pages y dominio geosm.ar; sin publicación ni cambios remotos realizados.
+
+## 2026-12-01 — decisiones vigentes
+- GitHub Pages mediante Actions, dominio NIC Argentina, Cloudflare Free DNS only; renovación de dominio como excepción al costo cero. Alternativas de hosting dinámico descartadas para esta etapa.
+- `main` producción y `develop` trabajo local; integración solo tras validación y autorización.
+- Identidad editorial-tecnológica y Montserrat local. Logo enlaza al inicio; menú hamburguesa móvil, footer fijo compacto y badge Proyecto geoSM. Se conserva catálogo de Datos.
+- Novedades: solo hechos publicados, máximo tres, sin archivo histórico propio. No anticipar contenidos.
+- Lab: instituciones y comunidades primero; arquitectura después. Directorio gris y tarjetas compactas con enlaces directos, ambos alimentados por `site/assets/lab.json`; directorio plegable en móvil. Se elimina metodología inicial de la página, no del registro de procedencia.
+- No implicar afiliación ni aval. INDEC como tarjeta propia cuando se utilicen sus datos; BAHRA como referencia de códigos, no fuente geométrica. Metadatos y nuevas capas diferidos.
+- Estado: diseño base validado; última revisión Lab pendiente de comprobación. DNS y HTTPS según infraestructura. Estas decisiones prevalecen sobre las anteriores incompatibles.

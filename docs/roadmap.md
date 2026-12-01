@@ -1,27 +1,21 @@
 # Roadmap
-| Etapa | Territorial | Tecnológica | Cierre |
-|---|---|---|---|
-| 0 | Identidad y propósito | Repositorio y documentación | Decisiones registradas |
-| 1 | Inventario y selección gradual | Evaluar recursos, tamaños y permisos | Primer conjunto evaluado |
-| 2 | Normalización y controles | Procesos reproducibles | Capas validadas |
-| 3 | Primeras consultas e informes | Prototipo geoSMart y sitio | Pruebas verificables |
-| 4 | Publicación progresiva | Metadatos, descargas autorizadas y accesibilidad | Producto público documentado |
-| 5 | Nuevas capas y diagnósticos | Mantenimiento, optimización y versiones | Procedimiento reproducible |
 
-Sin fechas rígidas. Roadmap tecnológico subordinado al territorial. Medir fuentes, recursos, capas, permisos, metadatos, vigencia, errores, tamaño, rendimiento, costo y esfuerzo. Línea de base pendiente.
+Sin fechas rígidas. El desarrollo tecnológico está subordinado a necesidades territoriales.
 
-## Prototipo 0.1.0
-Portada y cuatro secciones implementadas; dos geografías, catálogo y visor. Pendiente instalar dependencias, probar en escritorio y móvil, verificar fuentes/licencias, validar superficies, preparar despliegue y DNS. Radios e indicadores en etapa posterior.
+| Etapa | Estado al 1/12/2026 |
+|---|---|
+| Identidad, repositorio e inventario inicial | Completados |
+| Prototipo, visor y catálogo | Operativos con partido y localidades |
+| GitHub Pages y Actions | Operativos |
+| Dominio y HTTPS | DNS A/CNAME comprobados; validación GitHub y HTTPS pendientes |
+| Identidad v0.3.1 | Validada localmente |
+| Favicon y Lab en dos paneles | Entregados; última revisión pendiente de validación y commit |
+| Metadatos, fuentes y permisos | Diferidos por el responsable; permisos de capas ya públicas requieren revisión prioritaria |
+| Nuevas capas, radios e indicadores | Diferidos, sin fecha ni compromiso de versión |
+| Informes territoriales | Sin publicaciones confirmadas |
 
-## Estado al 27 de noviembre de 2026
+## Próximo cierre
 
-| Versión | Objetivo | Estado |
-|---|---|---|
-| v0.1.x | Prototipo fundacional | Completado localmente |
-| v0.2.0 | Catálogo de datos | Validado por el responsable |
-| v0.2.1 | Licencias y documentación | Actualización local |
-| v0.3.0 | GitHub Pages y dominio | Próxima meta |
-| v0.4.0 | Radios e indicadores | Propuesto |
-| v0.5.0 | Primer informe | Propuesto |
+Validar Lab en escritorio y teléfono; revisar cambios y documentación; completar HTTPS y comprobar sitio; autorizar integración de develop a main; comprobar despliegue. No anunciar contenidos futuros en la portada.
 
-Metadatos ampliados y responsive diferidos. Verificar permisos de terceros antes de publicación.
+Medir calidad, vigencia, cobertura, permisos, rendimiento, costo y esfuerzo. No confundir una etapa propuesta con una fecha de publicación.

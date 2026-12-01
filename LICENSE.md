@@ -18,3 +18,6 @@ Atribución sugerida para contenidos propios: «geoSM — [título del recurso],
 | Mapa base | OpenStreetMap | Datos ODbL; atribución y política de teselas independientes |
 
 Las bibliotecas conservan sus avisos de licencia en vendor. Antes de subir datos a un repositorio público, verificar las condiciones del recurso concreto. La disponibilidad pública no equivale por sí sola a permiso de redistribución. No se modifica la licencia de los GeoJSON ni GeoPackage derivados en esta actualización.
+
+## Estado al 1/12/2026
+Montserrat local conserva SIL Open Font License en `site/assets/vendor/montserrat/OFL.txt`. Las capas iniciales ya están publicadas; permanece pendiente documentar evidencia de permisos específicos y atribución. Revisar prioritariamente y corregir o retirar recursos si sus condiciones no permiten la publicación. No se alteran licencias de terceros.
