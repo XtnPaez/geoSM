@@ -25,7 +25,7 @@ NIC Argentina: registro y delegación a `casey.ns.cloudflare.com` y `chan.ns.clo
 | CNAME | www | xtnpaez.github.io |
 | TXT | _github-pages-challenge-xtnpaez | Valor de verificación existente (no reproducido) |
 
-Consultas a Google DNS confirmaron los cuatro A y CNAME. AAAA no comprobados mediante consulta pública. Pendiente: Check again en Pages, certificado, Enforce HTTPS, verificar dominio raíz, www, redirecciones, navegación y descargas. No retirar TXT ni activar proxy. Con Actions no se requiere archivo CNAME. Costo recurrente objetivo cero excepto renovación del dominio; no se contrataron servicios adicionales según responsable.
+Consultas a Google DNS confirmaron los cuatro A y CNAME. AAAA no comprobados mediante consulta pública. GitHub confirmó la validación DNS. El responsable confirmó HTTPS, acceso desde teléfono y PC, incluido acceso corporativo posteriormente restablecido. No se identificó la causa exacta de la interrupción inicial. No retirar TXT ni activar proxy. Con Actions no se requiere archivo CNAME. Costo recurrente objetivo cero excepto renovación del dominio; no se contrataron servicios adicionales según responsable.
 
 ## Operación y riesgos
 

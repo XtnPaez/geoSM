@@ -24,4 +24,7 @@ Texto neutro: #242424 sobre blanco y #F5F5F5 sobre oscuro. Solo SM cambia de col
 - Sin rediseño específico del catálogo, cambios de capas ni metadatos en esta etapa.
 
 ## Favicon y Lab
-Favicon común SM amarillo sobre oscuro, SVG y PNG. Lab: dos paneles, aproximadamente 25/75; badges grises #68717D agrupados y tarjetas compactas, enlaces externos en nueva pestaña. Instituciones y comunidades primero. Tres columnas en escritorio, dos en tablet y una en teléfono; directorio plegable en móvil. Estilos específicos en `site/assets/lab.css`. Última revisión pendiente de validación visual; la interfaz general v0.3.1 fue aprobada en escritorio y teléfono.
+Favicon común SM amarillo sobre oscuro, SVG y PNG. Lab: dos paneles, aproximadamente 25/75; badges grises #68717D agrupados y tarjetas compactas, enlaces externos en nueva pestaña. Instituciones y comunidades primero. Tres columnas en escritorio, dos en tablet y una en teléfono; directorio plegable en móvil. Estilos específicos en `site/assets/lab.css`. Lab integrado en la versión 0.3.2, cuya publicación fue confirmada por el responsable.
+
+## Proyecto geoSM — 0.3.3
+Página institucional con siete bloques conceptuales, encabezados en negrita, iconos lineales naranja `#A64B00`, dos columnas en escritorio y una en móvil, sin tarjetas individuales. Cierre centrado con «Los datos tienen lugar». Diseño aprobado por el responsable.

@@ -1,12 +1,12 @@
 # geoSM
 **Observatorio Territorial del partido de General San Martín**
 
-![Estado](https://img.shields.io/badge/estado-publicado-green) ![Desarrollo](https://img.shields.io/badge/develop-0.3.1-yellow)
+![Estado](https://img.shields.io/badge/estado-publicado-green) ![Versión](https://img.shields.io/badge/version-0.3.3-blue)
 
 Iniciativa ciudadana independiente y no gubernamental de datos abiertos, información geográfica y diagnóstico territorial. Acceso gratuito sin registro. No representa al municipio.
 
-- [Sitio publicado](https://xtnpaez.github.io/geoSM/)
-- Dominio propio: `geosm.ar` (validación de GitHub Pages y HTTPS pendientes al 1/12/2026).
+- [Sitio publicado](https://geosm.ar/)
+- Dominio propio: `geosm.ar`, con HTTPS operativo.
 
 | Producto | Función | Ruta web |
 |---|---|---|
@@ -15,11 +15,11 @@ Iniciativa ciudadana independiente y no gubernamental de datos abiertos, informa
 | geoSM Datos | Catálogo y descargas | `site/datos/` |
 | geoSM Informes | Análisis territoriales | `site/informes/` |
 | geoSM Lab | Directorio tecnológico e institucional | `site/lab/` |
-| Proyecto | Identidad y licencias | `site/proyecto/` |
+| Proyecto geoSM | Identidad y licencias | `site/proyecto/` |
 
 ## Estado al 1 de diciembre de 2026
 
-`main`: despliegue automático operativo, commit de referencia `c8bb82b`. `develop`: diseño v0.3.1 validado por el responsable en escritorio y teléfono, commit `7c2db24`; ajustes posteriores de favicon y Lab entregados, pendientes de commit y validación final. No se presume un merge ni un release etiquetado.
+La versión 0.3.2 fue publicada y validada por el responsable. La versión 0.3.3 incorpora la nueva presentación editorial de Proyecto geoSM. El despliegue se realiza automáticamente desde `main`. La publicación de esta revisión debe comprobarse en GitHub Actions.
 
 ## Desarrollo local
 

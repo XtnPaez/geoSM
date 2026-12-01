@@ -81,3 +81,8 @@ Catálogo estático inspirado en CKAN; inventario compartido `site/assets/layers
 - Lab: instituciones y comunidades primero; arquitectura después. Directorio gris y tarjetas compactas con enlaces directos, ambos alimentados por `site/assets/lab.json`; directorio plegable en móvil. Se elimina metodología inicial de la página, no del registro de procedencia.
 - No implicar afiliación ni aval. INDEC como tarjeta propia cuando se utilicen sus datos; BAHRA como referencia de códigos, no fuente geométrica. Metadatos y nuevas capas diferidos.
 - Estado: diseño base validado; última revisión Lab pendiente de comprobación. DNS y HTTPS según infraestructura. Estas decisiones prevalecen sobre las anteriores incompatibles.
+
+## 2026-12-01 — cierre y revisión editorial (acordado)
+- v0.3.2 publicada; rama develop cerrada. Dominio y HTTPS operativos según comprobaciones del responsable.
+- v0.3.3: título Proyecto geoSM, siete bloques editoriales, iconos naranja, composición sin tarjetas y cierre con lema. Se explicita la capacidad de construir infraestructura abierta de calidad con recursos accesibles. Se conserva la independencia y política de licencias.
+- Pausa tras publicar; próxima etapa centrada en datos, permisos y análisis territorial.
