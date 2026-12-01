@@ -1,0 +1,62 @@
+[
+  {
+    "cvc": "00115",
+    "id_referente": "eva",
+    "certeza": "Candidata; dedicatoria no confirmada"
+  },
+  {
+    "cvc": "01255",
+    "id_referente": "alfonsina",
+    "certeza": "Candidata; dedicatoria no confirmada"
+  },
+  {
+    "cvc": "03615",
+    "id_referente": "alfonsina",
+    "certeza": "Candidata; dedicatoria no confirmada"
+  },
+  {
+    "cvc": "00895",
+    "id_referente": "isabel",
+    "certeza": "Candidata; dedicatoria no confirmada"
+  },
+  {
+    "cvc": "01580",
+    "id_referente": "isabel",
+    "certeza": "Candidata; dedicatoria no confirmada"
+  },
+  {
+    "cvc": "01535",
+    "id_referente": "catalina",
+    "certeza": "Candidata; dedicatoria no confirmada"
+  },
+  {
+    "cvc": "02190",
+    "id_referente": "adelina",
+    "certeza": "Candidata; dedicatoria no confirmada"
+  },
+  {
+    "cvc": "02605",
+    "id_referente": "alicia",
+    "certeza": "Candidata; dedicatoria no confirmada"
+  },
+  {
+    "cvc": "02660",
+    "id_referente": "gabriela",
+    "certeza": "Candidata; dedicatoria no confirmada"
+  },
+  {
+    "cvc": "03155",
+    "id_referente": "claudia",
+    "certeza": "Candidata; dedicatoria no confirmada"
+  },
+  {
+    "cvc": "03365",
+    "id_referente": "ada",
+    "certeza": "Candidata; dedicatoria no confirmada"
+  },
+  {
+    "cvc": "03675",
+    "id_referente": "victoria",
+    "certeza": "Candidata; dedicatoria no confirmada"
+  }
+]

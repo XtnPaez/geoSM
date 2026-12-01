@@ -1,0 +1,17 @@
+# Informe 001 — Mujeres en el mapa
+
+Estado: revisión local, no autorizado para publicación. Versión de trabajo 0.1.
+
+Callejero exclusivo del informe, no incorporado al catálogo ni al visor. El límite se reutiliza desde site/geografias/partido.geojson, generado por tools/publicar_datos.py. No se requieren dependencias nuevas.
+
+## Validación
+
+880 entidades, códigos únicos como texto, geometrías válidas y no vacías según Shapely; 12 códigos seleccionados y 10 referentes candidatos. Fuente: consulta local del usuario. No equivale a censo de calles físicas ni dedicatorias confirmadas.
+
+## Pruebas locales
+
+Ejecutar python tools/publicar_datos.py y python -m http.server 8000 --directory site. Abrir /informes/ y /informes/001/. Verificar mapas, fichas, modales, teclado, móvil y enlaces. No publicar todavía.
+
+## Pendientes
+
+Fecha, URL y licencia de callejero; fuentes biográficas de cuatro notas provisionales; cinco identidades sin resolver; ordenanzas de nominación; retratos con licencia; fechas de publicación y actualización; pruebas de navegador. El catálogo contiene una única entrada local; no hay informes ficticios. La portada utiliza los ejes reales. JSON de referentes y vinculaciones independientes. No se han modificado componentes compartidos.

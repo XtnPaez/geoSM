@@ -1,0 +1,82 @@
+[
+  {
+    "id": "eva",
+    "nombre": "Eva Perón",
+    "detalle": "1919–1952 · Política",
+    "biografia": "María Eva Duarte de Perón fue actriz y una figura central del peronismo. Su actividad pública incluyó la promoción de derechos políticos de las mujeres y la asistencia social a través de la fundación que llevó su nombre.",
+    "fuente": "",
+    "estado": "Nota biográfica provisional, fuente pendiente"
+  },
+  {
+    "id": "alfonsina",
+    "nombre": "Alfonsina Storni",
+    "detalle": "1892–1938 · Literatura",
+    "biografia": "Poeta, dramaturga y periodista, desarrolló su obra en Argentina. Su escritura exploró la autonomía femenina y las convenciones sociales de su época.",
+    "fuente": "",
+    "estado": "Nota biográfica provisional, fuente pendiente"
+  },
+  {
+    "id": "isabel",
+    "nombre": "Infanta Isabel",
+    "detalle": "",
+    "biografia": "El título no permite identificar inequívocamente a la persona homenajeada.",
+    "fuente": "",
+    "estado": "Identidad pendiente"
+  },
+  {
+    "id": "catalina",
+    "nombre": "Catalina de Boyue",
+    "detalle": "",
+    "biografia": "Identidad pendiente de investigación documental.",
+    "fuente": "",
+    "estado": "Identidad pendiente"
+  },
+  {
+    "id": "adelina",
+    "nombre": "Adelina Hue",
+    "detalle": "",
+    "biografia": "Identidad pendiente de investigación documental.",
+    "fuente": "",
+    "estado": "Identidad pendiente"
+  },
+  {
+    "id": "alicia",
+    "nombre": "Alicia Moreau de Justo",
+    "detalle": "1885–1986 · Medicina y política",
+    "biografia": "Médica, socialista y activista por los derechos civiles y políticos de las mujeres en Argentina. Participó en iniciativas de educación y organización feminista.",
+    "fuente": "",
+    "estado": "Nota biográfica provisional, fuente pendiente"
+  },
+  {
+    "id": "gabriela",
+    "nombre": "Gabriela Mistral",
+    "detalle": "1889–1957 · Literatura y educación",
+    "biografia": "Poeta y educadora chilena, conocida también por su labor diplomática. Publicó Desolación en 1922 y Tala en 1938. En 1945 recibió el Premio Nobel de Literatura, el primero otorgado a las letras latinoamericanas. Su trayectoria docente y literaria se desarrolló en Chile y en diversos países.",
+    "fuente": "https://www.memoriachilena.gob.cl/602/w3-article-3429.html",
+    "estado": "Biografía documentada"
+  },
+  {
+    "id": "claudia",
+    "nombre": "Claudia Fernández",
+    "detalle": "",
+    "biografia": "Identidad pendiente de investigación documental.",
+    "fuente": "",
+    "estado": "Identidad pendiente"
+  },
+  {
+    "id": "ada",
+    "nombre": "Ada Elflein",
+    "detalle": "1880–1919 · Literatura",
+    "biografia": "Escritora y periodista argentina, conocida por sus relatos históricos y crónicas de viajes.",
+    "fuente": "",
+    "estado": "Nota biográfica provisional, fuente pendiente"
+  },
+  {
+    "id": "victoria",
+    "nombre": "Victoria de Pueyrredón",
+    "detalle": "",
+    "biografia": "Identidad pendiente de investigación documental.",
+    "fuente": "",
+    "estado": "Identidad pendiente"
+  }
+]
