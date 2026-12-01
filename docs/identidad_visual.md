@@ -10,4 +10,15 @@ Contraste calculado mediante luminancia relativa WCAG, objetivo 4,5:1 para texto
 | geoSM Informes | Rosa | `#B52D70` | 5.88:1 | `#FF85B5` | 7.11:1 |
 | geoSM Lab | Gris claro | `#68717D` | 4.94:1 | `#CDD2D9` | 10.59:1 |
 
-Texto neutro: #242424 sobre blanco y #F5F5F5 sobre oscuro. Solo SM cambia de color en el nombre. Tipografía común (familia definitiva pendiente). Usar color de producto en acentos, navegación, portadas y publicaciones; no depender solo del color para identificar secciones o estados. Mantener etiquetas visibles, foco de teclado, contraste de controles y pruebas de accesibilidad. Los tonos claros pueden utilizarse como decoración, no como texto sobre blanco sin verificar contraste. Las paletas cartográficas responden a las variables, no a la marca. Los ratios solo certifican los pares calculados, no la accesibilidad de una interfaz aún inexistente. Lema «Los datos tienen lugar» propuesto, no confirmado.
+Texto neutro: #242424 sobre blanco y #F5F5F5 sobre oscuro. Solo SM cambia de color en el nombre. Tipografía común: Montserrat. Usar color de producto en acentos, navegación, portadas y publicaciones; no depender solo del color para identificar secciones o estados. Mantener etiquetas visibles, foco de teclado, contraste de controles y pruebas de accesibilidad. Los tonos claros pueden utilizarse como decoración, no como texto sobre blanco sin verificar contraste. Las paletas cartográficas responden a las variables, no a la marca. Los ratios solo certifican los pares calculados, no la accesibilidad de una interfaz aún inexistente. El lema no se muestra en portada.
+
+
+## Decisiones del 1 de diciembre de 2026
+
+- Estética editorial-tecnológica; títulos neutros con SM en el color de cada producto.
+- Montserrat local, pesos 400–800, licencia SIL OFL; sin peticiones de fuentes en tiempo de navegación.
+- Cabecera y footer persistentes y compactos; logo enlaza al inicio, sin badge geoSM duplicado.
+- Menú hamburguesa en anchos inferiores a 768 px (umbral inicial a validar).
+- Badge Proyecto geoSM naranja, con las mismas dimensiones tipográficas y padding que los badges de navegación.
+- Novedades: máximo tres, sin archivo histórico propio; solo publicaciones efectivas. Editar `site/assets/news.json` y eliminar la entrada más antigua cuando corresponda.
+- Sin rediseño específico del catálogo, cambios de capas ni metadatos en esta etapa.
