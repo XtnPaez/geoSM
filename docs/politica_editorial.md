@@ -5,3 +5,6 @@ Formatos propuestos: mapa comentado, informe breve, estudio territorial. Dos lí
 
 ## Publicación y referencias — 2026-12-01
 No anticipar capas ni informes. Novedades: máximo tres publicaciones efectivas, sin archivo propio; Git conserva historial técnico. Lab referencia recursos efectivamente utilizados, identificando su contribución concreta y enlazando su sitio. CSV se identifica expresamente como formato previsto, no como producto publicado. No usar referencias para insinuar convenios o avales. Mantener la independencia explícita en Proyecto. La eliminación de metodología de Lab no elimina la obligación de documentar procedencia y limitaciones en el catálogo.
+
+## Presentación institucional — 0.3.3
+Proyecto geoSM presenta la identidad mediante siete bloques breves: independencia ciudadana, conocimiento territorial, acceso abierto, tecnología libre, transparencia, licencias y capacidad de construcción tecnológica. El lema permanece en Proyecto, no en portada.

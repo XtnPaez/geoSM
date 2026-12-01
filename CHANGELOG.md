@@ -73,3 +73,10 @@ Catálogo estático inspirado en CKAN; inventario compartido `site/assets/layers
 - Favicon SVG/PNG y Lab con tarjetas de arquitectura e instituciones.
 - Última revisión Lab: directorio de badges y catálogo compacto, fuente única `lab.json`, adaptación responsive. Entregada, pendiente de validación y commit.
 - Documentación consolidada. Sin merge ni release confirmado.
+
+## 0.3.2 — 2026-12-01
+- Integración de identidad responsive, favicon, Lab en dos paneles y documentación. Publicación y tag confirmados por el responsable. Dominio y HTTPS operativos; acceso móvil y corporativo confirmado.
+
+## 0.3.3 — 2026-12-01
+- Proyecto geoSM: siete bloques editoriales, encabezados destacados, iconos naranja, dos columnas en escritorio y una en móvil, cierre con lema.
+- Diseño aprobado por el responsable; actualización documental y del indicador de versión del footer. Sin cambios en datos ni infraestructura. Despliegue por verificar.
