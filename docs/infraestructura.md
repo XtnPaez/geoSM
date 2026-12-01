@@ -1,10 +1,32 @@
-# Infraestructura — precisiones pendientes
-Acordado: OSM como base, costo recurrente objetivo cero, calidad y portabilidad. No confundir licencia de datos OSM con política de teselas. Verificar atribución, caché, restricciones, CORS, disponibilidad y proveedor antes de publicar: https://operations.osmfoundation.org/policies/tiles/ y https://www.openstreetmap.org/copyright .
+# Infraestructura
 
-Evaluar procesamiento local QGIS/PostGIS, alojamiento estático GitHub Pages o alternativas, GeoJSON/PMTiles, Leaflet/MapLibre. Supabase solo ante necesidad dinámica comprobada. Medir tamaños, solicitudes parciales, cuotas, rendimiento móvil, mantenimiento y costos. No se han hecho pruebas ni seleccionado stack. Mantener originales fuera del repo público salvo autorización expresa; separar procesamiento y productos. Definir licencias propias antes de publicar. No guardar credenciales.
+## Arquitectura vigente
 
-Actualización: decisiones acordadas en docs/decisiones.md. Vista local mediante servidor HTTP estático; preparación con tools/preparar.py. No hay backend ni base remota. Proveedor de teselas propuesto para pruebas: tile.openstreetmap.org; verificar política y capacidad antes de publicar. DNS y despliegue diferidos.
+QGIS y PostgreSQL/PostGIS locales; HTML, CSS, JavaScript, Bootstrap 5.3.3 y Leaflet 1.9.4; Montserrat local. GeoJSON para geometrías web y GeoPackage para descarga. CSV para estadísticas vinculadas previsto, no implementado. Sin backend, autenticación, base remota ni compilación. Git es el control de versiones; GitHub Pages aloja el sitio estático.
 
-## Estado al 27 de noviembre de 2026
+## Publicación
 
-Stack acordado: QGIS/PostGIS local, HTML/CSS/JS, Leaflet y Bootstrap locales, OSM, GitHub Pages previsto. Catálogo y descargas validados localmente. Licencias propias adoptadas (ver LICENSE.md en raíz). Próxima etapa: revisar archivos publicables, permisos de terceros y política de teselas; configurar Actions, Pages, DNS y HTTPS. No se ha realizado despliegue. Metadatos ampliados y pruebas móviles diferidos.
+El workflow `.github/workflows/deploy.yml` se ejecuta en pushes a `main` o manualmente. Recupera el repo, configura Pages, ejecuta `python3 tools/publicar_datos.py`, verifica index y los cuatro archivos geográficos, empaqueta `site/` y despliega. El responsable confirmó funcionamiento público. `develop` no dispara el despliegue por push. Revisar el diff, validar y autorizar el merge antes de publicar.
+
+## Dominio y DNS — 2026-12-01
+
+NIC Argentina: registro y delegación a `casey.ns.cloudflare.com` y `chan.ns.cloudflare.com`. Cloudflare Free: DNS only, TTL Auto. GitHub: propiedad verificada y dominio personalizado asociado. Registros configurados:
+
+| Tipo | Nombre | Valor |
+|---|---|---|
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| AAAA | @ | 2606:50c0:8000::153 |
+| AAAA | @ | 2606:50c0:8001::153 |
+| AAAA | @ | 2606:50c0:8002::153 |
+| AAAA | @ | 2606:50c0:8003::153 |
+| CNAME | www | xtnpaez.github.io |
+| TXT | _github-pages-challenge-xtnpaez | Valor de verificación existente (no reproducido) |
+
+Consultas a Google DNS confirmaron los cuatro A y CNAME. AAAA no comprobados mediante consulta pública. Pendiente: Check again en Pages, certificado, Enforce HTTPS, verificar dominio raíz, www, redirecciones, navegación y descargas. No retirar TXT ni activar proxy. Con Actions no se requiere archivo CNAME. Costo recurrente objetivo cero excepto renovación del dominio; no se contrataron servicios adicionales según responsable.
+
+## Operación y riesgos
+
+Originales y respaldos locales fuera del repo público por defecto; secretos excluidos. Verificar permisos de redistribución, atribución, cuotas y rendimiento. OSM: distinguir licencia de datos de política de teselas: https://operations.osmfoundation.org/policies/tiles/ y https://www.openstreetmap.org/copyright . No se documentó una auditoría completa de cumplimiento. PMTiles, MapLibre y servicios dinámicos quedan como alternativas no adoptadas.
