@@ -86,3 +86,18 @@ Catálogo estático inspirado en CKAN; inventario compartido `site/assets/layers
 - v0.3.2 publicada; rama develop cerrada. Dominio y HTTPS operativos según comprobaciones del responsable.
 - v0.3.3: título Proyecto geoSM, siete bloques editoriales, iconos naranja, composición sin tarjetas y cierre con lema. Se explicita la capacidad de construir infraestructura abierta de calidad con recursos accesibles. Se conserva la independencia y política de licencias.
 - Pausa tras publicar; próxima etapa centrada en datos, permisos y análisis territorial.
+
+
+## 2026-12-22 — Evolución de geoSMart (diseño acordado)
+
+| ID | Estado | Decisión | Alternativa / justificación |
+|---|---|---|---|
+| D15 | Acordada | Explorador territorial híbrido sobre la IDE | Superar el visor exclusivamente centrado en capas sin perder catálogo, consultas ni libertad cartográfica. |
+| D16 | Acordada | Tres estados: territorial (inicial), temático y relacional | Una única aplicación y un único inventario en vez de dashboards independientes. |
+| D17 | Acordada | Diferenciar capa, vista, objeto, relación y ficha | Reutilizar recursos y navegar contexto con criterios documentados. |
+| D18 | Acordada | Paneles contraíbles, mapa central, ficha y tabla inferior | Adaptación a móvil y consulta mediante listado además del mapa. |
+| D19 | Decisión de implementación revisable | Conservar geoSMart, morado, Montserrat, Leaflet y mapa base existentes | No migrar por anticipado las dos capas GeoJSON. Evaluar MapLibre y PMTiles con datos de mayor volumen y mediciones reales. |
+| D20 | Implementación local pendiente de validación visual | Generar vínculos por coincidencia exacta de cod_partido; archivo JSON estático derivado | No afirmar contención espacial. Diferenciar relaciones atributivas, intersecciones, proximidad y accesibilidad. |
+| D21 | Pendiente | Perfiles demográficos, equipamientos, estilos temáticos avanzados y relaciones espaciales | Dependen de capas, metodología, permisos y datos disponibles. |
+
+No se cambian fuentes, geometrías, licencias, estructura de productos ni infraestructura. Mantener pendientes de licencias y metadatos. No confundir la existencia de registros con exhaustividad territorial. La descarga de recursos existentes permanece en geoSM Datos; nuevos formatos y exportaciones requieren confirmación de permisos. Revisión en develop; integración y publicación requieren validación y autorización.

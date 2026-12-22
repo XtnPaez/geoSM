@@ -80,3 +80,12 @@ Catálogo estático inspirado en CKAN; inventario compartido `site/assets/layers
 ## 0.3.3 — 2026-12-01
 - Proyecto geoSM: siete bloques editoriales, encabezados destacados, iconos naranja, dos columnas en escritorio y una en móvil, cierre con lema.
 - Diseño aprobado por el responsable; actualización documental y del indicador de versión del footer. Sin cambios en datos ni infraestructura. Despliegue por verificar.
+
+
+## 0.4.0-dev — 2026-12-22 (explorador territorial)
+- Rediseño de geoSMart: mapa central, navegación, ficha contraíble y tabla contextual.
+- Tres modos de exploración, vistas declarativas, búsqueda por nombre y código, selección resaltada y navegación entre objetos.
+- Se conservan las capas actuales, su orden inicial, controles y descargas existentes a través del catálogo.
+- Generación reproducible de relaciones partido/localidad por cod_partido; sin afirmar contención espacial ni incorporar nuevos datos.
+- Documentación del modelo, decisiones, roadmap y criterios de aceptación. Se mantiene Leaflet y el alojamiento estático.
+- Preparado sobre develop; no integrado ni publicado. Validación visual en navegador y de OSM pendiente.

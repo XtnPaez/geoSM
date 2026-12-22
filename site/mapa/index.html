@@ -1,1 +1,85 @@
-<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Visualizador | geoSM</title><link rel="icon" type="image/svg+xml" href="../assets/favicon.svg"><link rel="alternate icon" type="image/png" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/vendor/bootstrap/bootstrap.min.css"><link rel="stylesheet" href="../assets/vendor/montserrat/montserrat.css"><link rel="stylesheet" href="../assets/style.css?v=0.3.1"><link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css"><script defer src="../assets/layout.js?v=0.3.1"></script></head><body style="--accent:#8039B5"><div id="site-header"></div><main><h1>geo<span>SM</span>art</h1><p class="notice">Límites y superficies sujetos a validación de fuentes.</p><div class="viewer"><aside><details open><summary>Capas y controles</summary><div id="layers"></div><div id="legend"></div></details><p class="notice">Seleccioná una entidad en el mapa o en el listado.</p><label for="entities">Localidades</label><select id="entities"><option value="">Seleccionar</option></select></aside><div id="map" aria-label="Mapa de General San Martín"></div></div><p id="status" role="status"></p><script defer src="../assets/vendor/leaflet/leaflet.js"></script><script defer src="../assets/map.js"></script></main><div id="site-footer"></div></body></html>
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explorador territorial | geoSMart</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/vendor/montserrat/montserrat.css">
+  <link rel="stylesheet" href="../assets/style.css?v=0.3.1">
+  <link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="../assets/explorer.css?v=0.4.0-dev">
+  <script defer src="../assets/layout.js?v=0.3.1"></script>
+  <script defer src="../assets/vendor/leaflet/leaflet.js"></script>
+  <script defer src="../assets/map.js?v=0.4.0-dev"></script>
+</head>
+<body class="explorer-page" style="--accent:#8039B5">
+  <div id="site-header"></div>
+  <main class="explorer-main">
+    <div class="explorer-heading">
+      <div><h1>geo<span>SM</span>art</h1><p>Explorador territorial de General San Martín</p></div>
+      <a class="catalog-link" href="../datos/">Catálogo de datos ↗</a>
+    </div>
+    <div class="explorer-toolbar">
+      <div class="mode-switch" role="group" aria-label="Modo de exploración">
+        <button data-mode="territorial" aria-pressed="true">Territorio</button>
+        <button data-mode="tematico" aria-pressed="false">Temáticas</button>
+        <button data-mode="relacional" aria-pressed="false">Relaciones</button>
+      </div>
+      <div class="panel-tools" role="group" aria-label="Paneles del explorador">
+        <button id="toggle-nav" aria-expanded="true" aria-controls="explore-panel">Explorar</button>
+        <button id="toggle-ficha" aria-expanded="true" aria-controls="detail-panel">Ficha</button>
+        <button id="toggle-table" aria-expanded="false" aria-controls="records-panel">Registros</button>
+        <button id="reset-map" title="Volver al encuadre inicial">Encuadrar partido</button>
+      </div>
+    </div>
+    <p id="status" class="explorer-status" role="status" aria-live="polite">Cargando información territorial…</p>
+    <div id="workspace" class="explorer-workspace">
+      <aside id="explore-panel" class="explorer-panel explore-panel" aria-labelledby="explore-title">
+        <div class="panel-heading"><h2 id="explore-title">Explorar territorio</h2><button class="close-panel" data-close="nav" aria-label="Contraer exploración">×</button></div>
+        <div class="panel-body">
+          <div id="mode-content"></div>
+          <section class="finder" aria-labelledby="search-title">
+            <h3 id="search-title">Buscar un objeto</h3>
+            <label class="visually-hidden" for="object-search">Nombre de localidad o partido</label>
+            <input type="search" id="object-search" placeholder="Nombre o código…" autocomplete="off">
+            <p id="search-count" class="subtle" aria-live="polite"></p>
+            <ul id="object-results" class="object-list" aria-label="Objetos disponibles"></ul>
+          </section>
+          <details id="layer-controls" class="layer-controls">
+            <summary>Capas y controles</summary>
+            <div id="layers"></div>
+          </details>
+        </div>
+      </aside>
+      <section class="map-panel" aria-label="Mapa interactivo">
+        <div class="map-context"><span id="map-context-label">General San Martín</span><button id="clear-selection" hidden>Limpiar selección</button></div>
+        <div id="map" aria-label="Mapa de General San Martín"></div>
+        <div id="legend" class="map-legend" aria-label="Leyenda de capas visibles"></div>
+        <p class="map-note">Límites y superficies sujetos a validación de fuentes.</p>
+      </section>
+      <aside id="detail-panel" class="explorer-panel detail-panel" aria-labelledby="detail-title">
+        <div class="panel-heading"><h2 id="detail-title">Ficha territorial</h2><button class="close-panel" data-close="ficha" aria-label="Contraer ficha">×</button></div>
+        <div class="panel-body" id="feature-detail" aria-live="polite">
+          <p class="subtle">Seleccioná un objeto en el mapa o en el listado.</p>
+        </div>
+      </aside>
+    </div>
+    <section id="records-panel" class="records-panel" hidden aria-labelledby="records-title">
+      <div class="panel-heading"><h2 id="records-title">Registros</h2><button class="close-panel" data-close="table" aria-label="Cerrar registros">×</button></div>
+      <div class="records-controls">
+        <label for="record-layer">Capa</label><select id="record-layer"></select>
+        <label for="record-scope">Alcance</label><select id="record-scope"><option value="all">Todos</option><option value="context">Selección y vinculados</option></select>
+        <label for="record-search" class="visually-hidden">Filtrar registros</label><input type="search" id="record-search" placeholder="Filtrar registros…">
+        <a id="record-download" href="../datos/">Datos y descargas</a>
+      </div>
+      <p id="record-count" class="subtle" aria-live="polite"></p>
+      <div id="records-content" class="table-scroll" tabindex="0" role="region" aria-label="Tabla de atributos"></div>
+      <p class="subtle records-note">Las descargas existentes y sus condiciones se consultan en geoSM Datos.</p>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>

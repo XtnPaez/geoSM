@@ -1,0 +1,20 @@
+{
+  "defaultView": "territorio",
+  "themes": [
+    {"id": "referencia", "title": "Geografías de referencia"},
+    {"id": "poblacion", "title": "Población"},
+    {"id": "educacion", "title": "Educación"},
+    {"id": "salud", "title": "Salud"},
+    {"id": "movilidad", "title": "Movilidad"},
+    {"id": "ambiente", "title": "Ambiente"},
+    {"id": "desarrollo", "title": "Desarrollo urbano"},
+    {"id": "comunidad", "title": "Comunidad"},
+    {"id": "infraestructura", "title": "Infraestructura"},
+    {"id": "historia", "title": "Historia territorial"}
+  ],
+  "views": [
+    {"id": "territorio", "theme": "referencia", "title": "Partido y localidades", "description": "Organización territorial", "layers": ["localidades", "partido"]},
+    {"id": "localidades", "theme": "referencia", "title": "Localidades", "description": "Delimitaciones y códigos de referencia", "layers": ["localidades"]},
+    {"id": "partido", "theme": "referencia", "title": "Límite del partido", "description": "Unidad administrativa de referencia", "layers": ["partido"]}
+  ]
+}

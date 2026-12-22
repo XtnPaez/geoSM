@@ -58,7 +58,12 @@
         "file": "localidades.gpkg",
         "bytes": 163840
       }
-    ]
+    ],
+    "objectType": "Localidad",
+    "idField": "id",
+    "nameField": "nombre",
+    "theme": "referencia",
+    "dateReference": null
   },
   {
     "id": "partido",
@@ -122,6 +127,11 @@
         "file": "partido.gpkg",
         "bytes": 102400
       }
-    ]
+    ],
+    "objectType": "Partido",
+    "idField": "id",
+    "nameField": "nombre",
+    "theme": "referencia",
+    "dateReference": null
   }
 ]
