@@ -1,6 +1,8 @@
 # Informe 001 — Mujeres en el mapa
 
-Estado: revisión local, no autorizado para publicación. Versión de trabajo 0.2.
+Estado editorial: revisión, no autorizado para publicación formal. Versión de trabajo 0.2.
+
+**Nota de estado (22/12/2026):** el código y los recursos del informe están presentes en `main` y en el artefacto de GitHub Pages de la versión 0.4.0. Esto no acredita validación documental, permisos de redistribución ni autorización editorial. El catálogo y la página conservan su rótulo de revisión. No difundir como informe final hasta resolver estos pendientes.
 
 Callejero exclusivo del informe, no incorporado al catálogo ni al visor. El límite se reutiliza desde site/geografias/partido.geojson, generado por tools/publicar_datos.py. No se requieren dependencias nuevas.
 

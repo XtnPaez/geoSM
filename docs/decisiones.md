@@ -97,7 +97,14 @@ Catálogo estático inspirado en CKAN; inventario compartido `site/assets/layers
 | D17 | Acordada | Diferenciar capa, vista, objeto, relación y ficha | Reutilizar recursos y navegar contexto con criterios documentados. |
 | D18 | Acordada | Paneles contraíbles, mapa central, ficha y tabla inferior | Adaptación a móvil y consulta mediante listado además del mapa. |
 | D19 | Decisión de implementación revisable | Conservar geoSMart, morado, Montserrat, Leaflet y mapa base existentes | No migrar por anticipado las dos capas GeoJSON. Evaluar MapLibre y PMTiles con datos de mayor volumen y mediciones reales. |
-| D20 | Implementación local pendiente de validación visual | Generar vínculos por coincidencia exacta de cod_partido; archivo JSON estático derivado | No afirmar contención espacial. Diferenciar relaciones atributivas, intersecciones, proximidad y accesibilidad. |
+| D20 | Implementada y desplegada; comprobación visual de producción pendiente | Generar vínculos por coincidencia exacta de cod_partido; archivo JSON estático derivado | No afirmar contención espacial. Diferenciar relaciones atributivas, intersecciones, proximidad y accesibilidad. |
 | D21 | Pendiente | Perfiles demográficos, equipamientos, estilos temáticos avanzados y relaciones espaciales | Dependen de capas, metodología, permisos y datos disponibles. |
 
-No se cambian fuentes, geometrías, licencias, estructura de productos ni infraestructura. Mantener pendientes de licencias y metadatos. No confundir la existencia de registros con exhaustividad territorial. La descarga de recursos existentes permanece en geoSM Datos; nuevos formatos y exportaciones requieren confirmación de permisos. Revisión en develop; integración y publicación requieren validación y autorización.
+No se cambian fuentes, geometrías, licencias, estructura de productos ni infraestructura. Mantener pendientes de licencias y metadatos. No confundir la existencia de registros con exhaustividad territorial. La descarga de recursos existentes permanece en geoSM Datos; nuevos formatos y exportaciones requieren confirmación de permisos. Implementación inicialmente preparada en develop; integración y publicación sujetas a validación y autorización.
+
+## 2026-12-22 — Cierre de la versión 0.4.0
+
+- Prueba local del explorador aprobada por el responsable; se autorizó la integración en `main` (commit `7fb8df5`). GitHub Actions [#4](https://github.com/XtnPaez/geoSM/actions/runs/51109246538) concluyó con éxito tras reintentar la publicación.
+- Se consolida la denominación de versión 0.4.0 en la documentación, el pie de página y las novedades. La actualización de cierre se aplica directamente a `main` por acuerdo explícito; las futuras funcionalidades mantienen el flujo por `develop`.
+- Se conserva Leaflet y el esquema estático. No implica autorización para nuevas fuentes o relaciones espaciales. Verificación visual online, revisión móvil y documentación de licencias siguen pendientes.
+- Informe 001 incluido técnicamente en el despliegue, todavía identificado como revisión editorial; no se altera su estado de autorización ni se anuncia una publicación formal.

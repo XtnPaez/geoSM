@@ -2,21 +2,21 @@
 
 Sin fechas rígidas. El desarrollo tecnológico está subordinado a necesidades territoriales.
 
-| Etapa | Estado al 1/12/2026 |
+| Etapa | Estado al 22/12/2026 |
 |---|---|
 | Identidad, repositorio e inventario inicial | Completados |
-| Prototipo, visor y catálogo | Operativos con partido y localidades |
+| Explorador territorial y catálogo | v0.4.0 desplegada; partido, localidades y vínculos por código |
 | GitHub Pages y Actions | Operativos |
 | Dominio y HTTPS | Operativos, acceso confirmado |
 | Identidad v0.3.1 | Validada localmente |
 | Favicon y Lab en dos paneles | Publicados en v0.3.2 |
 | Metadatos, fuentes y permisos | Diferidos por el responsable; permisos de capas ya públicas requieren revisión prioritaria |
 | Nuevas capas, radios e indicadores | Diferidos, sin fecha ni compromiso de versión |
-| Informes territoriales | Sin publicaciones confirmadas |
+| Informes territoriales | Informe 001 presente en el sitio en revisión editorial; publicación formal pendiente |
 
-## Cierre de etapa
+## Cierre de etapa — 0.4.0
 
-Versión 0.3.2 publicada y confirmada. Nueva página Proyecto geoSM aprobada para v0.3.3; verificar despliegue. Pausa acordada. Al retomar, priorizar fuentes, licencias, metadatos, capas e informes, sin anunciar contenidos futuros.
+Diseño aprobado, prueba local informada como satisfactoria por el responsable e integración autorizada a `main`. El despliegue de [GitHub Actions #4](https://github.com/XtnPaez/geoSM/actions/runs/51109246538) finalizó correctamente. Pendiente registrar verificación visual de producción, pruebas móviles y auditoría de fuentes y permisos. El informe 001 no se da por publicado editorialmente.
 
 Medir calidad, vigencia, cobertura, permisos, rendimiento, costo y esfuerzo. No confundir una etapa propuesta con una fecha de publicación.
 
@@ -25,12 +25,12 @@ Medir calidad, vigencia, cobertura, permisos, rendimiento, costo y esfuerzo. No 
 
 | Etapa | Funcionalidad | Criterio de cierre | Estado |
 |---|---|---|---|
-| E1 | Mapa, paneles, búsqueda y capas | Consulta de las dos capas existentes; opacidad, orden y encuadre | Implementación local; validación de navegador pendiente |
-| E2 | Objetos y fichas | Selección por mapa o listado; identificadores y fuentes | Implementación local; validación de navegador pendiente |
-| E3 | Perfil territorial | Partido y localidades vinculados por código; indicar ausencia de otros indicadores | Implementación local; validación de navegador pendiente |
-| E4 | Vistas temáticas | Vistas reutilizables sobre las capas existentes; temáticas sin datos diferenciadas | Implementación local; ampliar con datos validados |
-| E5 | Modo relacional | Navegación de ida y vuelta, metodología visible y relaciones destacadas | Implementación local para vínculo atributivo; relaciones espaciales pendientes |
+| E1 | Mapa, paneles, búsqueda y capas | Consulta de las dos capas existentes; opacidad, orden y encuadre | Desplegado; comprobar producción y móvil |
+| E2 | Objetos y fichas | Selección por mapa o listado; identificadores y fuentes | Desplegado; comprobar producción y móvil |
+| E3 | Perfil territorial | Partido y localidades vinculados por código; indicar ausencia de otros indicadores | Desplegado; comprobar producción y móvil |
+| E4 | Vistas temáticas | Vistas reutilizables sobre las capas existentes; temáticas sin datos diferenciadas | Desplegado con tres vistas de referencia; ampliar con datos validados |
+| E5 | Modo relacional | Navegación de ida y vuelta, metodología visible y relaciones destacadas | Desplegado para vínculo atributivo; relaciones espaciales pendientes |
 | E6 | Indicadores y comparación | Series, unidades, cobertura y denominadores documentados | Pendiente de datos y de definición metodológica |
 | E7 | Escalado | Medir peso, tiempos, memoria, solicitudes parciales y compatibilidad antes de MapLibre/PMTiles | Pendiente de necesidades comprobadas |
 
-La evolución no implica publicar novedades ni cambiar main. Verificar el inventario, licencias, pruebas en escritorio y móvil, y comportamiento de teselas antes de integrar.
+Mantener el trabajo de futuras funcionalidades en `develop`, validar antes de integrar a `main` y comunicar solo contenidos efectivamente publicados. Priorizar inventario, licencias, pruebas en dispositivos y disponibilidad de teselas.

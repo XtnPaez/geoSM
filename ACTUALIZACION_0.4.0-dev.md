@@ -1,4 +1,6 @@
-# geoSMart — Actualización de desarrollo 0.4.0-dev
+# geoSMart — Actualización de desarrollo 0.4.0-dev (histórico)
+
+> Antecedente del paquete de desarrollo. La versión funcional se integró a main y se desplegó el 22/12/2026 como 0.4.0. Las instrucciones originales se conservan debajo por trazabilidad; no corresponden al cierre actual.
 
 Aplicar **solo** sobre la rama develop de XtnPaez/geoSM. La base utilizada fue el commit ce4d887f1f68ae6b228f7d968eddbb4d8bec2858. El ZIP contiene únicamente los archivos nuevos o modificados; no contiene geometrías, bibliotecas ni archivos generados. No cargar main ni activar el despliegue manual.
 

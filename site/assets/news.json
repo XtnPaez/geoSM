@@ -1,5 +1,11 @@
 [
   {
+    "fecha": "2026-12-22",
+    "titulo": "geoSMart: nuevo explorador territorial",
+    "descripcion": "Tres modos de explorar el partido, sus localidades y los vínculos entre objetos geográficos, con fichas y vistas temáticas.",
+    "enlace": "mapa/"
+  },
+  {
     "fecha": "2026-12-01",
     "titulo": "Primera publicación de geoSM",
     "descripcion": "El visualizador territorial y el catálogo de datos ya están disponibles.",

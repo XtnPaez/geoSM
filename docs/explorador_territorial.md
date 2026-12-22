@@ -1,8 +1,9 @@
 # geoSMart — Modelo de exploración territorial
 
 **Fecha:** 2026-12-22  
-**Estado:** diseño acordado; implementación de desarrollo 0.4.0-dev, no publicada.  
-**Base:** rama develop, commit `ce4d887f1f68ae6b228f7d968eddbb4d8bec2858`.
+**Estado:** versión 0.4.0 integrada a producción; despliegue de GitHub Actions exitoso.  
+**Base del desarrollo:** rama develop, commit `ce4d887f1f68ae6b228f7d968eddbb4d8bec2858`.  
+**Integración:** rama main, commit `7fb8df59a0c3812b06aee0c171aebbaed30bddb2`; [ejecución de publicación #4](https://github.com/XtnPaez/geoSM/actions/runs/51109246538).
 
 ## Alcance y arquitectura
 
@@ -61,7 +62,7 @@ Tipo `partido_codigo`: coincidencia exacta del atributo cod_partido entre una lo
 | Dirección | Localidad hacia partido; navegación inversa disponible |
 | Naturaleza | Relación atributiva derivada, no contención espacial |
 | Control | Rechazar IDs duplicados/ausentes y códigos de partido ambiguos; registrar localidades sin correspondencia |
-| Resultado sobre los insumos de develop | 29 vínculos y 0 localidades sin correspondencia |
+| Resultado sobre los insumos publicados | 29 vínculos y 0 localidades sin correspondencia |
 | Limitación | No valida límites, contención geométrica, coberturas ni exhaustividad del universo de localidades |
 
 Las relaciones futuras deben especificar tipo, dirección, método, versión o fecha de referencia y limitaciones. Para relaciones espaciales, producirlas fuera del navegador con PostGIS y CRS apropiado. No usar distancias euclidianas como accesibilidad real sin declarar metodología. Las claves deben permanecer verificables y los resultados reproducibles.
@@ -95,7 +96,7 @@ Pre-requisitos: ejecutar `python tools/publicar_datos.py` desde el repositorio y
 | Error de red | Aviso visible; consulta de capas locales aunque no cargue el mapa base o los vínculos |
 | Investigación y permisos | Registrar fuente exacta, fecha, licencia y atribución antes de nuevos datos o exportaciones |
 
-**Ejecutado en el entorno de preparación:** síntaxis JS, compilación Python, generación y validación de vínculos sobre GeoJSON reales, comprobación estática de contratos y recursos (HTTP 200 para los diez recursos comprobados), y simulación de inicialización, búsqueda, selección, navegación de relaciones y vistas con dobles de DOM y Leaflet. El Chromium local no pudo iniciar porque falta el binario ejecutable; quedan pendientes la prueba visual y las interacciones en navegador real, incluyendo OSM y el comportamiento responsive. No se afirma que la aplicación esté publicada o validada visualmente.
+**Ejecutado en el entorno de preparación:** síntaxis JS, compilación Python, generación y validación de vínculos sobre GeoJSON reales, comprobación estática de contratos y recursos (HTTP 200 para los diez recursos comprobados), y simulación de inicialización, búsqueda, selección, navegación de relaciones y vistas con dobles de DOM y Leaflet. El Chromium local no pudo iniciar porque falta el binario ejecutable; quedan pendientes la prueba visual y las interacciones en navegador real, incluyendo OSM y el comportamiento responsive. Posteriormente el responsable manifestó conformidad con la prueba local y autorizó la integración a main. La ejecución de GitHub Actions #4 terminó correctamente; queda pendiente registrar la comprobación visual online y de los distintos tamaños de pantalla. El despliegue exitoso no equivale a una auditoría exhaustiva de comportamiento visual.
 
 ### Controles reproducibles
 
